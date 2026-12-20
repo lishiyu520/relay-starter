@@ -1,4 +1,4 @@
-FROM teddysun/xray:26.9.30
+FROM teddysun/xray:26.11.9
 
 COPY start.sh /start.sh
 RUN chmod +x /start.sh
